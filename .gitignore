@@ -54,6 +54,7 @@ Thumbs.db
 # Internal — not part of the public submission
 /CLAUDE.md
 /docs/brief.md
+/.notes/
 
 # Local MCP config (machine-specific path)
 /.mcp.json
